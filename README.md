@@ -17,6 +17,11 @@
 
 ## 🚀 Run
 ```bash
+sudo apt update
+sudo apt install python3 -y
+git clone https://github.com/YOUR_USERNAME/ThreatLens.git
+cd ThreatLens
+chmod +x threatlens.py
 python3 threatlens.py
 ```
 
